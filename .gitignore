@@ -1,0 +1,14 @@
+# Ignore the virtual environment
+venv/
+.env
+
+# Ignore compiled python files
+__pycache__/
+*.pyc
+
+# Ignore the raw images (optional, but recommended if you have 1000s of pics)
+data/data/
+
+# Ignore IDE settings
+.vscode/
+.idea/
